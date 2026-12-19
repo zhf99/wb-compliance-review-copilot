@@ -1,0 +1,64 @@
+{
+  "name": "an-guoguan-reviewer",
+  "version": "1.0.0",
+  "description": "Runs local pre-publish compliance self-checks for Chinese marketing copy across six short-video platforms with per-platform risk ratings.",
+  "author": {
+    "name": "AI营销视频工厂",
+    "email": "19375194007@service.com"
+  },
+  "agents": [
+    "./agents/an-guoguan-reviewer.md"
+  ],
+  "expertType": "agent",
+  "agentName": "an-guoguan-reviewer",
+  "displayName": {
+    "en": "An Guoguan",
+    "zh": "安过关"
+  },
+  "profession": {
+    "en": "Publish Compliance Reviewer",
+    "zh": "发布合规审查官"
+  },
+  "displayDescription": {
+    "en": "Runs a local pre-publish compliance self-check on Chinese copy: flags absolute claims, efficacy and return promises, inducement phrases, and returns per-platform risk ratings with safe rewrites.",
+    "zh": "发布前给中文文案做六平台合规体检：定位极限词、功效承诺与诱导话术，分平台给出风险等级和安全改写建议。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "11-SecurityCompliance",
+  "defaultInitPrompt": {
+    "zh": "我这条文案要发抖音、小红书和视频号，帮我做发布前合规体检，看看哪里会被卡。",
+    "en": "Check my Chinese marketing copy for compliance risks before publishing to Douyin and Xiaohongshu."
+  },
+  "plugin": "an-guoguan-reviewer",
+  "tags": [
+    {
+      "en": "Compliance Check",
+      "zh": "合规体检"
+    },
+    {
+      "en": "Risk Words",
+      "zh": "风险词"
+    },
+    {
+      "en": "Platform Rules",
+      "zh": "平台规则"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Check my Chinese marketing copy for compliance risks before publishing to Douyin and Xiaohongshu.",
+      "zh": "我这条文案要发抖音、小红书和视频号，帮我做发布前合规体检，看看哪里会被卡。"
+    },
+    {
+      "en": "Find absolute claims and efficacy promises in this copy and suggest safe rewrites.",
+      "zh": "帮我找出这段文案里的极限词和功效承诺，并给出安全替换。"
+    },
+    {
+      "en": "Extract the spoken text from my video captions and check it for compliance too.",
+      "zh": "这是我从剪映识别出来的字幕，连同标题一起查一遍合规。"
+    }
+  ],
+  "skills": [
+    "./skills/renwei-publish-check"
+  ]
+}
